@@ -1,0 +1,67 @@
+{
+  "datasets": [
+    {
+      "name": "3e5a2dd2",
+      "displayName": "Constant Value Query Output",
+      "queryLines": [
+        "select 123"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "name": "3f982507",
+      "displayName": "pg001",
+      "layout": [
+        {
+          "widget": {
+            "name": "05be0769",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "3e5a2dd2",
+                  "fields": [
+                    {
+                      "name": "123",
+                      "expression": "`123`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "table",
+              "encodings": {
+                "columns": [
+                  {
+                    "fieldName": "123"
+                  }
+                ]
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 2,
+            "y": 0,
+            "width": 6,
+            "height": 6
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    }
+  ],
+  "uiSettings": {
+    "theme": {
+      "widgetHeaderAlignment": "ALIGNMENT_UNSPECIFIED"
+    },
+    "applyModeEnabled": false
+  }
+}
