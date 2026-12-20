@@ -1,0 +1,37 @@
+name: Copy code to Databricks
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_path:
+        description: Databricks workspace folder
+        required: true
+        default: /Workspace/Shared/proj_001
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
+      DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
+      TARGET_PATH: ${{ inputs.target_path }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install Databricks CLI
+        uses: databricks/setup-cli@main
+
+      - name: Stage files (without Git and GitHub files)
+        run: rsync -a --exclude '.git' --exclude '.github' ./ "$RUNNER_TEMP/code/"
+
+      - name: Copy code to the workspace
+        run: |
+          databricks workspace mkdirs "$TARGET_PATH"
+          databricks workspace import-dir "$RUNNER_TEMP/code" "$TARGET_PATH" --overwrite
+
+      - name: List what was copied
+        run: databricks workspace list "$TARGET_PATH"
