@@ -4,6 +4,9 @@ bundle:
 include:
   - resources/*.yml
 
+workspace:
+  file_path: /Workspace/proj_001
+
 targets:
   dev:
     default: true
