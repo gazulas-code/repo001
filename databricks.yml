@@ -7,6 +7,13 @@ include:
 workspace:
   file_path: /Workspace/proj_001
 
+sync:
+  exclude:
+    - .github/
+    - resources/
+    - databricks.yml
+    - README.md
+
 targets:
   dev:
     default: true
