@@ -6,7 +6,7 @@ on:
       target_path:
         description: Databricks workspace folder
         required: true
-        default: /Workspace/Shared/proj_001
+        default: /Workspace/proj_001
 
 permissions:
   contents: read
