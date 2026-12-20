@@ -1,0 +1,15 @@
+resources:
+  jobs:
+    jb001:
+      name: jb001
+      tasks:
+        - task_key: tsk001
+          notebook_task:
+            notebook_path: /Workspace/proj_001/001/Nb_001
+            source: WORKSPACE
+          min_retry_interval_millis: 900000
+          disable_auto_optimization: true
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED
+      parent_path: /Workspace/proj_001/001
