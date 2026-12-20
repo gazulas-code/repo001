@@ -4,6 +4,10 @@ bundle:
 include:
   - resources/*.yml
 
+variables:
+  warehouse_id:
+    description: SQL warehouse used by the dashboard
+
 workspace:
   file_path: /Workspace/proj_001
 
@@ -11,10 +15,15 @@ sync:
   exclude:
     - .github/
     - resources/
+    - dashboards/
     - databricks.yml
     - README.md
 
 targets:
   dev:
     default: true
-  prod: {}
+    variables:
+      warehouse_id: 16d405356da68d53
+  prod:
+    variables:
+      warehouse_id: 00df84de37757abb
