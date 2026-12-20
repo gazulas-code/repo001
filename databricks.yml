@@ -22,8 +22,4 @@ sync:
 targets:
   dev:
     default: true
-    variables:
-      warehouse_id: 16d405356da68d53
-  prod:
-    variables:
-      warehouse_id: 00df84de37757abb
+  prod: {}
