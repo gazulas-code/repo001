@@ -5,7 +5,7 @@ resources:
       tasks:
         - task_key: tsk001
           notebook_task:
-            notebook_path: ../001/Nb_001.ipynb
+            notebook_path: ../../001/Nb_001.ipynb
           min_retry_interval_millis: 900000
           disable_auto_optimization: true
       queue:
