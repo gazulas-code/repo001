@@ -1,0 +1,10 @@
+bundle:
+  name: repo001
+
+include:
+  - resources/*.yml
+
+targets:
+  dev:
+    default: true
+  prod: {}
