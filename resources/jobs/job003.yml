@@ -1,0 +1,26 @@
+resources:
+  jobs:
+    job003:
+      name: job003
+      tasks:
+        - task_key: nb001
+          notebook_task:
+            notebook_path: /Workspace/proj_001/001/Nb_001
+            source: WORKSPACE
+          job_cluster_key: Job_cluster
+      job_clusters:
+        - job_cluster_key: Job_cluster
+          new_cluster:
+            spark_version: 18.x-scala2.13
+            azure_attributes:
+              first_on_demand: 1
+              spot_bid_max_price: -1
+            node_type_id: Standard_D4ds_v4
+            enable_elastic_disk: true
+            data_security_mode: DATA_SECURITY_MODE_AUTO
+            runtime_engine: STANDARD
+            kind: CLASSIC_PREVIEW
+            is_single_node: true
+      queue:
+        enabled: true
+      parent_path: /Workspace/proj_001/001
