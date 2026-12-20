@@ -2,7 +2,7 @@ bundle:
   name: repo001
 
 include:
-  - resources/*.yml
+  - resources/**/*.yml
 
 variables:
   warehouse_id:
