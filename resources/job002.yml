@@ -1,7 +1,7 @@
 resources:
   jobs:
     jb001:
-      name: jb001
+      name: jb002
       tasks:
         - task_key: tsk001
           notebook_task:
