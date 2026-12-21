@@ -2,5 +2,5 @@ resources:
   dashboards:
     db001:
       display_name: DB001
-      file_path: ../../dashboards/db001.lvdash.json
+      file_path: ../../001/db001.lvdash.json
       warehouse_id: ${var.warehouse_id}
