@@ -23,4 +23,3 @@ resources:
             is_single_node: true
       queue:
         enabled: true
-      parent_path: /Workspace/proj_001/001
