@@ -15,7 +15,7 @@ sync:
   exclude:
     - .github/
     - resources/
-    - dashboards/
+    - 001/*.lvdash.json
     - databricks.yml
     - README.md
 
